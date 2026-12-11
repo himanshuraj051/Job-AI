@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tracker",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["tracker.py"],
+      "port": 8787
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["Site/build.py", "--serve", "8801"],
+      "port": 8801
+    },
+    {
+      "name": "demo",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["Demo/demo_people.py", "--port", "8799"],
+      "port": 8799
+    }
+  ]
+}
